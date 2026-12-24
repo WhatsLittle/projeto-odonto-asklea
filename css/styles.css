@@ -460,10 +460,6 @@ p + p {
   border-radius: var(--radius);
 }
 
-.pos-bottom {
-  object-position: 50% 78%;
-}
-
 .pos-top {
   object-position: 50% 38%;
 }
@@ -2008,12 +2004,11 @@ ul.prose {
 }
 
 /* ==========================================================================
-   ANIMAÇÕES, MODO DE REVISÃO E ACESSIBILIDADE
+   ANIMAÇÕES E ACESSIBILIDADE
    Revelação ao rolar: o JavaScript marca com is-pending só o que está abaixo da primeira
    tela, então nada visível ao abrir a página é escondido. O pulso do botão de WhatsApp
    anima transform e opacity em um pseudo-elemento e roda três vezes.
-   Destaque dos textos a confirmar em ?revisao. Com prefers-reduced-motion, todas as
-   transições e animações são desligadas.
+   Com prefers-reduced-motion, todas as transições e animações são desligadas.
    ========================================================================== */
 [data-reveal] {
   transition: opacity 0.6s, transform 0.6s;
@@ -2038,31 +2033,6 @@ html.smooth-scroll {
     opacity: 0;
     transform: scale(1.6);
   }
-}
-
-mark.ref {
-  background: none;
-  color: inherit;
-}
-
-.review-note {
-  display: none;
-}
-
-.revisao mark.ref {
-  padding: 0 0.25em;
-  border-radius: 3px;
-  background: #fff1b8;
-}
-
-.revisao .review-note {
-  display: block;
-  margin-bottom: 1.5rem;
-  padding: 0.8rem 1rem;
-  border-left: 4px solid var(--star);
-  border-radius: 8px;
-  background: #fff8dc;
-  font-size: 0.85rem;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -388,19 +388,6 @@
     update();
   }
 
-  function initRevisionMode() {
-    try {
-      if (location.search.includes("revisao")) sessionStorage.setItem("revisao", "1");
-      if (location.search.includes("sem-revisao")) sessionStorage.removeItem("revisao");
-      if (sessionStorage.getItem("revisao") === "1") {
-        document.documentElement.classList.add("revisao");
-      }
-    } catch {
-      /* sessionStorage indisponível: segue sem o modo de revisão */
-    }
-  }
-
-  initRevisionMode();
   initWindowMode();
 
   document.addEventListener("DOMContentLoaded", () => {
