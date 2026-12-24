@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asklea.little8.com.br/sitemap.xml
