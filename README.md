@@ -134,6 +134,7 @@ projeto-odonto-asklea/
 - **Git e GitHub** para o controle de versões
 - **GitHub Pages** para a publicação, com domínio próprio
 - **Chrome DevTools e Lighthouse** para testar e medir
+- **Prettier** para padronizar a formatação do código
 
 ---
 
