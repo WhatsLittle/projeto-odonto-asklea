@@ -4,9 +4,9 @@
    900 e 992px) acrescentam colunas em telas maiores. Blocos max-width (560, 599 e 991px)
    ajustam apenas o celular.
    
-   Blocos: Fontes · 1 Variáveis · 2 Base · 3 Utilidades · 4 Componentes · 5 Cabeçalho · 6 Banner
-   7 Seções da home · 8 Páginas internas · 9 Contato · 10 Política · 11 Rodapé
-   12 Janela e cookies · 13 Animações e acessibilidade
+   Blocos: Fontes · Variáveis · Base · Utilidades · Componentes · Cabeçalho · Banner
+   Seções da home · Páginas internas · Contato · Política · Rodapé
+   Janela e cookies · Animações e acessibilidade
    ========================================================================== */
 
 /* ==========================================================================
@@ -1596,7 +1596,7 @@ ul.prose {
    RODAPÉ
    CSS Grid de 5 colunas no desktop (3 conteúdos + 2 separadores flexíveis),
    o que deixa o espaço entre as colunas sempre igual. No celular, uma coluna.
-   Barra inferior com Flexbox para alinhar os links legais e o crédito.
+   Barra inferior com Flexbox para alinhar os links legais, o aviso de demonstração e o crédito.
    Os links ganham área de toque com padding vertical, compensado por margem negativa
    para não afastar as linhas.
    ========================================================================== */
