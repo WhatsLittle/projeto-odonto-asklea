@@ -24,18 +24,16 @@
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const pad = (number) => String(number).padStart(2, "0");
-  const whatsappLink = (text) =>
-    `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  const whatsappLink = (text) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
   function initWhatsAppFeedback() {
     document.addEventListener("click", (event) => {
       const link = event.target.closest("[data-wa]");
       if (!link || reducedMotionQuery.matches) return;
 
-      link.animate(
-        [{ transform: "scale(1)" }, { transform: "scale(0.94)" }, { transform: "scale(1)" }],
-        { duration: 220 }
-      );
+      link.animate([{ transform: "scale(1)" }, { transform: "scale(0.94)" }, { transform: "scale(1)" }], {
+        duration: 220,
+      });
     });
   }
 
@@ -60,11 +58,9 @@
       submenuButton.setAttribute("aria-expanded", String(open));
     };
 
-    menuButton?.addEventListener("click", () =>
-      setMenu(!nav.classList.contains("is-open"))
-    );
+    menuButton?.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
     submenuButton?.addEventListener("click", () =>
-      setSubmenu(desktopQuery.matches || !submenu.classList.contains("is-open"))
+      setSubmenu(desktopQuery.matches || !submenu.classList.contains("is-open")),
     );
 
     submenuItem?.addEventListener("mouseenter", () => {
@@ -157,7 +153,7 @@
           observer.unobserve(entry.target);
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.12 },
     );
 
     items
@@ -203,12 +199,7 @@
         const next = SCHEDULE[(day + offset) % 7];
         if (!next || (offset === 0 && now >= next[0])) continue;
 
-        const when =
-          offset === 0
-            ? "hoje"
-            : offset === 1
-              ? "amanhã"
-              : WEEKDAYS[(day + offset) % 7];
+        const when = offset === 0 ? "hoje" : offset === 1 ? "amanhã" : WEEKDAYS[(day + offset) % 7];
         text = `Fechado · abre ${when} às ${pad(next[0])}:00`;
         break;
       }
@@ -333,12 +324,9 @@
       const data = new FormData(form);
       const name = String(data.get("nome") || "").trim();
       const phone = String(data.get("telefone") || "").trim();
-      const message =
-        String(data.get("mensagem") || "").trim() || "Gostaria de agendar uma avaliação.";
+      const message = String(data.get("mensagem") || "").trim() || "Gostaria de agendar uma avaliação.";
 
-      window.location.assign(
-        whatsappLink(`Olá! Meu nome é ${name} (${phone}). ${message}`)
-      );
+      window.location.assign(whatsappLink(`Olá! Meu nome é ${name} (${phone}). ${message}`));
     });
   }
 
@@ -354,9 +342,7 @@
 
   function initScrollSpy() {
     const links = $$("[data-spy]");
-    const sections = links
-      .map((link) => document.getElementById(link.dataset.spy))
-      .filter(Boolean);
+    const sections = links.map((link) => document.getElementById(link.dataset.spy)).filter(Boolean);
     if (!sections.length) return;
 
     let ticking = false;
@@ -383,7 +369,7 @@
         ticking = true;
         requestAnimationFrame(update);
       },
-      { passive: true }
+      { passive: true },
     );
     update();
   }
