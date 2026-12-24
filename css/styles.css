@@ -1679,6 +1679,7 @@ ul.prose {
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
+  text-align: center;
   gap: 0.4rem 1.5rem;
 }
 
