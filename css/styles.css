@@ -1583,6 +1583,11 @@ ul.prose {
   text-align: center;
 }
 
+.error-page .rule {
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* ==========================================================================
    RODAPÉ
    CSS Grid de 5 colunas no desktop (3 conteúdos + 2 separadores flexíveis),
